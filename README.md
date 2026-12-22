@@ -1,4 +1,4 @@
-<img src="space.svg" width="100%" alt="qwx77 builds with claude">
+<img src="hacker.svg" width="100%" alt="KAYLIO in ASCII art, hacker terminal style">
 
 ### Hey, I'm qwx77 👋
 
