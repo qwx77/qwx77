@@ -16,9 +16,6 @@ A tiny offline practice tool for **Dark Souls** and **Elden Ring** on Windows. O
 
 ### 🛠️ What I build with
 
-<img alt="Claude" src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white">
-<img alt="Rust" src="https://img.shields.io/badge/Rust-1f1f1f?style=for-the-badge&logo=rust&logoColor=white">
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-<img alt="Roblox Studio" src="https://img.shields.io/badge/Roblox%20Studio-00A2FF?style=for-the-badge&logo=robloxstudio&logoColor=white">
+<img alt="Claude" src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white"> <img alt="Rust" src="https://img.shields.io/badge/Rust-1f1f1f?style=for-the-badge&logo=rust&logoColor=white"> <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"> <img alt="Roblox Studio" src="https://img.shields.io/badge/Roblox%20Studio-00A2FF?style=for-the-badge&logo=robloxstudio&logoColor=white">
 
 <sub>Got an idea or found a bug? Open an issue on the project.</sub>
