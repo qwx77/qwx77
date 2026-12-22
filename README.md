@@ -1,4 +1,4 @@
-<img src="banner.svg" width="100%" alt="qwx77 builds with claude">
+<img src="space.svg" width="100%" alt="qwx77 builds with claude">
 
 ### Hey, I'm qwx77 👋
 
