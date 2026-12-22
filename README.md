@@ -1,4 +1,4 @@
-<img src="banner.svg" width="100%" alt="qwx77, young vibecoder from Belgium">
+<img src="banner.svg" width="100%" alt="qwx77 builds with claude">
 
 ### Hey, I'm qwx77 👋
 
